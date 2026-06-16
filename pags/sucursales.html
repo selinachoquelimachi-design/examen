@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="css/style2.css">
+</head>
+<body>
+    <div class="container-fluid">
+    <div class="row d-flex justify-content-center">
+        <div class="col">
+            <ul class="nav nav-pills justify-content-center">
+  <li class="nav-item">
+    <a class="nav-link " aria-current="page" href="../index.html">emapa</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link " href="ofertas.html">ofertas</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active" href="sucursales.html">sucursal</a>
+  </li>
+
+</ul>
+<div class="container mt-4">
+
+  <div class="row justify-content-center">
+
+    <!-- COLUMNA 1 -->
+    <div class="col-md-4 mb-3 align-items-center">
+
+      <div class="accordion" id="accordionLaPaz">
+
+        <!-- LA PAZ -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingLP">
+
+            <button class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseLP">
+
+              La Paz
+            </button>
+
+          </h2>
+
+          <div id="collapseLP"
+               class="accordion-collapse collapse show"
+               data-bs-parent="#accordionLaPaz">
+
+            <div class="accordion-body">
+              <strong>Sucursal Central La Paz</strong><br>
+              Dirección: Av. Mariscal Santa Cruz<br>
+              Atención: 08:00 - 18:00<br>
+              Servicios: Atención al cliente y ventas.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- COCHABAMBA -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingCB">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseCB">
+
+              Cochabamba
+            </button>
+
+          </h2>
+
+          <div id="collapseCB"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionLaPaz">
+
+            <div class="accordion-body">
+              <strong>Sucursal Cochabamba</strong><br>
+              Dirección: Av. Heroínas<br>
+              Atención: 09:00 - 17:00<br>
+              Servicios: Soporte técnico y ventas.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SANTA CRUZ -->
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingSC">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseSC">
+
+              Santa Cruz
+            </button>
+
+          </h2>
+
+          <div id="collapseSC"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionLaPaz">
+
+            <div class="accordion-body">
+              <strong>Sucursal Santa Cruz</strong><br>
+              Dirección: Av. Banzer<br>
+              Atención: 08:30 - 19:00<br>
+              Servicios: Distribución y atención comercial.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLUMNA 2 -->
+    <div class="col-md-4 mb-3">
+
+      <div class="accordion" id="accordionSucre">
+
+        <!-- ORURO -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#oruro">
+
+              Oruro
+            </button>
+
+          </h2>
+
+          <div id="oruro"
+               class="accordion-collapse collapse show"
+               data-bs-parent="#accordionSucre">
+
+            <div class="accordion-body">
+              Sucursal Oruro especializada en atención regional.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- POTOSI -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#potosi">
+
+              Potosí
+            </button>
+
+          </h2>
+
+          <div id="potosi"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionSucre">
+
+            <div class="accordion-body">
+              Sucursal Potosí con atención al cliente y soporte.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- CHUQUISACA -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#chuquisaca">
+
+              Chuquisaca
+            </button>
+
+          </h2>
+
+          <div id="chuquisaca"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionSucre">
+
+            <div class="accordion-body">
+              Oficina regional ubicada en Sucre.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COLUMNA 3 -->
+    <div class="col-md-4 mb-3">
+
+      <div class="accordion" id="accordionBeni">
+
+        <!-- TARIJA -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#tarija">
+
+              Tarija
+            </button>
+
+          </h2>
+
+          <div id="tarija"
+               class="accordion-collapse collapse show"
+               data-bs-parent="#accordionBeni">
+
+            <div class="accordion-body">
+              Sucursal Tarija especializada en servicios comerciales.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- BENI -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#beni">
+
+              Beni
+            </button>
+
+          </h2>
+
+          <div id="beni"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionBeni">
+
+            <div class="accordion-body">
+              Atención regional en Trinidad, Beni.
+            </div>
+
+          </div>
+        </div>
+
+        <!-- PANDO -->
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+
+            <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#pando">
+
+              Pando
+            </button>
+
+          </h2>
+
+          <div id="pando"
+               class="accordion-collapse collapse"
+               data-bs-parent="#accordionBeni">
+
+            <div class="accordion-body">
+              Oficina de atención ubicada en Cobija.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+<div class="footer  bg-primary mt-4 py-3">
+    <div class="col d-flex justify-content-center ">
+        Copyright © Autor: Selina Choque Limachi
+    </div>
+</div>
+        </div>
+</body>
+</html>
